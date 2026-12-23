@@ -1,0 +1,377 @@
+﻿<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>WebP Compressor — Compress Images to WebP Without Losing Quality | TinyJPG</title>
+  <meta name="description" content="Free WebP compressor that runs in your browser. Convert and compress JPG, PNG, and WebP images to WebP without visible quality loss. No uploads, batch and ZIP download." />
+  <meta name="keywords" content="webp compressor, compress webp, lossless webp, jpg to webp, png to webp, reduce webp size, tinyjpg" />
+  <meta name="author" content="thisizasif" />
+  <meta name="robots" content="index, follow" />
+  <meta name="theme-color" content="#2563eb" />
+  <meta name="application-name" content="TinyJPG" />
+  <meta name="apple-mobile-web-app-title" content="TinyJPG" />
+  <meta name="referrer" content="strict-origin-when-cross-origin" />
+  <link rel="canonical" href="https://thisizasif.github.io/TinyJPG/webp-compressor.html" />
+  <link rel="manifest" href="manifest.webmanifest" />
+  <link rel="icon" type="image/svg+xml" href="favicon.svg" sizes="any" />
+  <meta property="og:title" content="WebP Compressor — Compress Images to WebP Without Losing Quality | TinyJPG" />
+  <meta property="og:description" content="Compress images to WebP in your browser without visible quality loss. Private, batch-ready, instant downloads." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://thisizasif.github.io/TinyJPG/webp-compressor.html" />
+  <meta property="og:site_name" content="TinyJPG" />
+  <meta property="og:locale" content="en_US" />
+  <meta property="og:image" content="https://thisizasif.github.io/TinyJPG/src/Banner.png" />
+  <meta property="og:image:type" content="image/png" />
+  <meta property="og:image:width" content="1536" />
+  <meta property="og:image:height" content="1024" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="WebP Compressor — Compress Images to WebP Without Losing Quality | TinyJPG" />
+  <meta name="twitter:description" content="Compress images to WebP in your browser without visible quality loss. Private, batch-ready, instant downloads." />
+  <meta name="twitter:image" content="https://thisizasif.github.io/TinyJPG/src/Banner.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600&family=Outfit:wght@400;500;600;700&display=swap" rel="stylesheet" />
+   <link rel="stylesheet" href="styles.css" />
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "WebApplication",
+      "name": "TinyJPG WebP Compressor",
+      "url": "https://thisizasif.github.io/TinyJPG/webp-compressor.html",
+      "description": "Compress images to WebP in your browser without visible quality loss. Private, batch-ready, instant downloads.",
+      "applicationCategory": "MultimediaApplication",
+      "operatingSystem": "Any",
+      "creator": {
+        "@type": "Person",
+        "name": "thisizasif"
+      },
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      }
+    }
+  </script>
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Does the WebP compressor reduce image quality?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "PNG images are converted to lossless WebP, so every pixel stays identical. JPG and WebP images are saved at high quality with no visible difference. If a file can't be made smaller that way, the original is kept unchanged."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Are my images uploaded?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. Compression runs locally in your browser. Your images never leave your device."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Which files can I compress to WebP?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "JPG, PNG, and WebP images. Animated WebP and GIF files are kept as they are so the animation isn't lost."
+          }
+        }
+      ]
+    }
+  </script>
+</head>
+<body data-preserve-quality data-settings-key="webp-compressor-settings">
+  <div class="bg"></div>
+  <div class="shell">
+    <header class="header">
+      <div class="brand">
+        <div class="brand-mark">IC</div>
+        <div class="brand-text">
+          <h1>WebP Compressor</h1>
+          <p>Compress JPG, PNG, and WebP images to WebP without losing quality. A <a href="index.html">TinyJPG</a> tool.</p>
+          <div class="hero-badges">
+            <span class="badge">Private</span>
+            <span class="badge">Offline</span>
+            <span class="badge badge--accent">No quality loss</span>
+          </div>
+        </div>
+      </div>
+      <div class="header-actions">
+        <button class="btn btn-ghost" id="clearAll" type="button">Clear</button>
+        <button class="btn btn-ghost" id="downloadZip" type="button">Download ZIP</button>
+        <button class="btn" id="compressAll" type="button">Compress all</button>
+      </div>
+    </header>
+
+    <div class="header-strip">
+      <div class="strip-item">Private in-browser compression</div>
+      <div class="strip-item">Quality preserved</div>
+      <div class="strip-item">Batch export with ZIP</div>
+    </div>
+
+    <section class="ad-panel" aria-label="Advertisement">
+      <div class="ad-label">Sponsored</div>
+      <div class="ad-slot">
+        <script src="https://pl28663348.effectivegatecpm.com/83/34/f2/8334f22f868ad31e9b902763a508e086.js"></script>
+        <noscript>
+          <div class="ad-placeholder">Ads require JavaScript.</div>
+        </noscript>
+      </div>
+    </section>
+
+    <main class="main">
+      <section class="panel controls">
+        <div class="panel-title">
+          <h2>Upload</h2>
+          <p>Drop images and they are compressed to WebP automatically.</p>
+        </div>
+
+        <div class="dropzone" id="dropzone">
+          <input class="file-input" id="fileInput" type="file" accept="image/jpeg,image/png,image/webp,image/gif,image/bmp" multiple />
+          <div class="dropzone-content">
+            <div class="dropzone-icon">+</div>
+            <div class="dropzone-title">Drop images here</div>
+            <div class="dropzone-sub">or click to browse files</div>
+          </div>
+        </div>
+
+        <div class="settings">
+          <div class="setting">
+            <label for="format">Output format</label>
+            <select id="format" disabled>
+              <option value="image/webp">WebP</option>
+            </select>
+          </div>
+
+          <div class="setting-grid">
+            <div>
+              <label for="maxWidth">Max width (px)</label>
+              <input id="maxWidth" type="number" min="0" placeholder="Original" />
+            </div>
+            <div>
+              <label for="maxHeight">Max height (px)</label>
+              <input id="maxHeight" type="number" min="0" placeholder="Original" />
+            </div>
+          </div>
+
+          <div class="hint">PNG images become lossless WebP. JPG and WebP images are saved at high quality. If a file can't get smaller without losing quality, the original is kept. Leave max width and height empty to keep the original dimensions. Metadata is removed during compression.</div>
+        </div>
+      </section>
+
+      <section class="panel results">
+        <div class="results-header">
+          <div>
+            <h2>Results</h2>
+            <p>Preview and download compressed files.</p>
+          </div>
+          <div class="results-meta">
+            <button class="density-toggle" id="densityToggle" type="button" aria-pressed="false">
+              <span class="density-label" id="densityLabel">Comfort</span>
+              <span class="density-dot"></span>
+            </button>
+            <span class="results-count" id="resultCount">0 files</span>
+            <span class="results-count" id="summaryStats">0 KB saved</span>
+          </div>
+        </div>
+        <div class="stats-strip">
+          <div class="stat-chip">
+            <span>Original</span>
+            <strong id="totalOriginal">0 KB</strong>
+          </div>
+          <div class="stat-chip">
+            <span>Output</span>
+            <strong id="totalOutput">0 KB</strong>
+          </div>
+          <div class="stat-chip stat-chip--accent">
+            <span>Saved</span>
+            <strong id="totalSaved">0 KB</strong>
+          </div>
+        </div>
+
+        <div class="results-actions" id="resultsActions" hidden>
+          <button class="btn btn-ghost" id="compressAllResults" type="button">Compress all</button>
+          <button class="btn" id="downloadAllResults" type="button">Download all</button>
+        </div>
+
+        <div class="results-list" id="resultsList">
+          <div class="empty">No images yet. Upload to see results.</div>
+        </div>
+      </section>
+    </main>
+    <section class="ad-panel" aria-label="Advertisement">
+      <div class="ad-label">Sponsored</div>
+      <div class="ad-slot">
+        <script src="https://pl28663427.effectivegatecpm.com/c6/3f/9e/c63f9e205f4bc872eed6b6ae78bcfaf7.js"></script>
+        <noscript>
+          <div class="ad-placeholder">Ads require JavaScript.</div>
+        </noscript>
+      </div>
+    </section>
+
+    <section class="ad-panel" aria-label="Advertisement">
+      <div class="ad-label">Sponsored</div>
+      <div class="ad-slot">
+        <script async="async" data-cfasync="false" src="https://pl28663481.effectivegatecpm.com/be8098078028b58d360e27d39b0de755/invoke.js"></script>
+        <div id="container-be8098078028b58d360e27d39b0de755"></div>
+        <noscript>
+          <div class="ad-placeholder">Ads require JavaScript.</div>
+        </noscript>
+      </div>
+    </section>
+
+    <section class="ad-panel" aria-label="Advertisement">
+      <div class="ad-label">Sponsored</div>
+      <div class="ad-slot">
+        <script>
+          atOptions = {
+            'key' : 'ab2ea196c29b3317b49e496320a8e8fe',
+            'format' : 'iframe',
+            'height' : 60,
+            'width' : 468,
+            'params' : {}
+          };
+        </script>
+        <script src="https://www.highperformanceformat.com/ab2ea196c29b3317b49e496320a8e8fe/invoke.js"></script>
+        <noscript>
+          <div class="ad-placeholder">Ads require JavaScript.</div>
+        </noscript>
+      </div>
+    </section>
+
+    <section class="seo-panel">
+      <div class="seo-hero">
+        <h2>Compress to WebP Without Losing Quality</h2>
+        <p>
+          WebP files are smaller than JPG and PNG at the same visual quality. This tool converts and compresses your
+          images to WebP in your browser and never trades away quality to do it.
+        </p>
+      </div>
+      <div class="seo-grid">
+        <div class="seo-card">
+          <h3>How it keeps quality</h3>
+          <ul class="seo-list">
+            <li>PNG to lossless WebP, pixel for pixel</li>
+            <li>JPG and WebP saved at high quality</li>
+            <li>No automatic downscaling</li>
+            <li>Original kept if it can't get smaller</li>
+          </ul>
+        </div>
+        <div class="seo-card">
+          <h3>Common Questions</h3>
+          <details class="seo-faq">
+            <summary>Does the WebP compressor reduce image quality?</summary>
+            <p>PNG images are converted to lossless WebP, so every pixel stays identical. JPG and WebP images are saved at high quality with no visible difference. If a file can't be made smaller that way, the original is kept unchanged.</p>
+          </details>
+          <details class="seo-faq">
+            <summary>Are my images uploaded?</summary>
+            <p>No. Compression runs locally in your browser. Your images never leave your device.</p>
+          </details>
+          <details class="seo-faq">
+            <summary>Which files can I compress to WebP?</summary>
+            <p>JPG, PNG, and WebP images. Animated WebP and GIF files are kept as they are so the animation isn't lost.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <div>
+        <div class="footer-title">More Tools</div>
+        <div class="footer-groups">
+          <div class="footer-group">
+            <div class="footer-group-title">Image Tools</div>
+            <div class="footer-links">
+              <a href="index.html" class="footer-link">Image Compressor</a>
+              <a href="#" class="footer-link">JPG Compressor</a>
+              <a href="#" class="footer-link">PNG Compressor</a>
+              <a href="webp-compressor.html" class="footer-link">WebP Compressor</a>
+              <a href="#" class="footer-link">GIF Compressor</a>
+              <a href="#" class="footer-link">Resize Image</a>
+              <a href="#" class="footer-link">Crop Image</a>
+              <a href="#" class="footer-link">Rotate Image</a>
+              <a href="#" class="footer-link">Flip Image</a>
+              <a href="#" class="footer-link">Image Optimizer</a>
+              <a href="#" class="footer-link">Image Upscaler</a>
+              <a href="#" class="footer-link">Image Downscaler</a>
+            </div>
+          </div>
+          <div class="footer-group">
+            <div class="footer-group-title">Image Converters</div>
+            <div class="footer-links">
+              <a href="#" class="footer-link">JPG to PNG</a>
+              <a href="#" class="footer-link">PNG to JPG</a>
+              <a href="#" class="footer-link">Image to WebP</a>
+              <a href="#" class="footer-link">WebP to JPG</a>
+              <a href="#" class="footer-link">WebP to PNG</a>
+              <a href="#" class="footer-link">HEIC Converter</a>
+              <a href="#" class="footer-link">AVIF Converter</a>
+              <a href="#" class="footer-link">AVIF to JPG</a>
+              <a href="#" class="footer-link">AVIF to PNG</a>
+              <a href="#" class="footer-link">Image to Base64</a>
+              <a href="#" class="footer-link">Base64 to Image</a>
+            </div>
+          </div>
+          <div class="footer-group">
+            <div class="footer-group-title">PDF Tools</div>
+            <div class="footer-links">
+              <a href="#" class="footer-link">PDF Compressor</a>
+              <a href="#" class="footer-link">PDF Merger</a>
+              <a href="#" class="footer-link">PDF Splitter</a>
+              <a href="#" class="footer-link">Compress PDF</a>
+              <a href="#" class="footer-link">Unlock PDF</a>
+              <a href="#" class="footer-link">Protect PDF</a>
+              <a href="#" class="footer-link">Rotate PDF</a>
+              <a href="#" class="footer-link">Watermark PDF</a>
+              <a href="#" class="footer-link">Remove PDF Pages</a>
+              <a href="#" class="footer-link">Reorder PDF Pages</a>
+            </div>
+          </div>
+          <div class="footer-group">
+            <div class="footer-group-title">PDF Converters</div>
+            <div class="footer-links">
+              <a href="#" class="footer-link">Image to PDF</a>
+              <a href="#" class="footer-link">Merge Images to PDF</a>
+              <a href="#" class="footer-link">JPG to PDF</a>
+              <a href="#" class="footer-link">PNG to PDF</a>
+              <a href="#" class="footer-link">PDF to Image</a>
+              <a href="#" class="footer-link">PDF to JPG</a>
+              <a href="#" class="footer-link">PDF to PNG</a>
+              <a href="#" class="footer-link">PDF to Text</a>
+              <a href="#" class="footer-link">PDF to Word</a>
+              <a href="#" class="footer-link">Word to PDF</a>
+              <a href="#" class="footer-link">PDF to PPT</a>
+              <a href="#" class="footer-link">PPT to PDF</a>
+              <a href="#" class="footer-link">PDF to Excel</a>
+              <a href="#" class="footer-link">Excel to PDF</a>
+            </div>
+          </div>
+          <div class="footer-group">
+            <div class="footer-group-title">Utilities</div>
+            <div class="footer-links">
+              <a href="#" class="footer-link">SVG Optimizer</a>
+              <a href="#" class="footer-link">Batch Rename Images</a>
+              <a href="#" class="footer-link">ZIP Creator</a>
+              <a href="#" class="footer-link">ZIP Extractor</a>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="footer-meta">(c) 2026 TinyJPG</div>
+    </footer>
+
+    <div class="mobile-actions" aria-label="Quick actions">
+      <button class="btn btn-ghost" id="clearAllMobile" type="button">Clear</button>
+      <button class="btn btn-ghost" id="downloadZipMobile" type="button">Download ZIP</button>
+      <button class="btn" id="compressAllMobile" type="button">Compress all</button>
+    </div>
+  </div>
+  <script src="https://cdn.jsdelivr.net/npm/jszip@3.10.1/dist/jszip.min.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

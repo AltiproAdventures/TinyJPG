@@ -1560,3 +1560,16 @@ img, video, canvas, iframe {
     padding-bottom: 90px;
   }
 }
+
+.results-actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  gap: 10px;
+  margin: 14px 0;
+}
+
+.results-actions[hidden],
+.btn[hidden] {
+  display: none;
+}
